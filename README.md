@@ -1,0 +1,2 @@
+# CustomerBonusExtension
+Business Central extension
